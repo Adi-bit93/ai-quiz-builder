@@ -27,12 +27,12 @@ export default function QuizResult() {
           <p className="text-gray-600 mb-4">
             Quiz results could not be found.
           </p>
-          <button
+          {/* <button
             onClick={() => navigate("/dashboard")}
             className="px-6 py-2 bg-blue-500 text-white rounded-lg shadow hover:bg-blue-600 transition"
           >
             Back to Dashboard
-          </button>
+          </button> */}
         </div>
       </div>
     );
