@@ -3,7 +3,7 @@ import { asyncHandler } from '../utils/asyncHandler.js';
 import { ApiError } from '../utils/ApiError.js';
 import { ApiResponse } from '../utils/ApiResponse.js';
 import { generateMockQuestions } from '../services/ai.services.js';
-import options from 'sanitize-html';
+// import options from 'sanitize-html';
 import crypto from "crypto";
 import { GoogleGenerativeAI } from "@google/generative-ai";
 
@@ -32,7 +32,7 @@ const generateQuizAI = asyncHandler(async (req, res) => {
 
     let aiQuestions;
     try {
-        const model = genAI.getGenerativeModel({ model: "gemini-2.0-flash" });
+        const model = genAI.getGenerativeModel({ model: "gemini-3.8-flash" });
         const result = await model.generateContent(prompt);
 
         // Get text output safely
