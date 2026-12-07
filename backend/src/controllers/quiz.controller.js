@@ -32,7 +32,7 @@ const generateQuizAI = asyncHandler(async (req, res) => {
 
     let aiQuestions;
     try {
-        const model = genAI.getGenerativeModel({ model: "gemini-3.8-flash" });
+        const model = genAI.getGenerativeModel({ model: "gemini-3.5-flash-lite" });
         const result = await model.generateContent(prompt);
 
         // Get text output safely
